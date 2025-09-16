@@ -1,0 +1,82 @@
+
+    .navbar {
+      background-color: #121212;
+      
+    }
+    .navbar-brand {
+      color: #fff !important;
+      font-weight: bold;
+    }
+    .search-box input {
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+      border: none;
+    }
+    .search-box input::placeholder {
+      color: #bbb;
+    }
+    .btn-login, .btn-signup {
+      margin-left: 5px;
+    }
+
+    .auth-box {
+      background: rgba(28, 28, 28, 0.85);
+      border-radius: 15px;
+      padding: 40px;
+      width: 380px;
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+      margin: auto; /* centers it vertically */
+    }
+
+    .auth-box h2 {
+      margin-bottom: 20px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .form-control {
+      background: rgba(255,255,255,0.1);
+      border: none;
+      color: #fff;
+    }
+
+    .form-control::placeholder {
+      color: #ccc;
+    }
+
+    .btn-main {
+      background: #ff4757;
+      border: none;
+      width: 100%;
+      color: #fff;
+      font-weight: bold;
+    }
+    .btn-main:hover {
+      background: #e84118;
+    }
+
+    .auth-links {
+      margin-top: 15px;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+    .auth-links a {
+      color: #1e90ff;
+      text-decoration: none;
+    }
+    .auth-links a:hover {
+      text-decoration: underline;
+    }
+
+    .btn-steam {
+      background: #171a21;
+      color: #fff;
+      width: 100%;
+      font-weight: bold;
+      border: none;
+      margin-top: 10px;
+    }
+    .btn-steam:hover {
+      background: #22252d;
+    }

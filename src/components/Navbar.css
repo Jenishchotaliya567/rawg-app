@@ -1,0 +1,147 @@
+body {
+  background-color: #0d0d0d;
+  color: #fff;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.navbar {
+  background-color: #121212;
+  
+}
+.search-box {
+  width: 50% !important; 
+}
+
+.navbar-brand {
+  color: #fff !important;
+  font-weight: bold;
+}
+.search-box input {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  width: 100%;
+  margin-left: 55px;
+}
+.search-box input::placeholder {
+  color: #535151;
+}
+.btn-login,
+.btn-signup {
+  margin-left: 5px;
+}
+
+.auth-box {
+  background: rgba(28, 28, 28, 0.85);
+  border-radius: 15px;
+  padding: 40px;
+  width: 340px;
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+  margin: auto; /* centers it vertically */
+}
+
+.auth-box h2 {
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.form-control {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: #fff;
+}
+
+.form-control::placeholder {
+  color: #ccc;
+}
+
+.btn-main {
+  background: #ff4757;
+  border: none;
+  width: 100%;
+  color: #fff;
+  font-weight: bold;
+}
+.btn-main:hover {
+  background: #e84118;
+}
+
+.auth-links {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+.auth-links a {
+  color: #1e90ff;
+  text-decoration: none;
+}
+.auth-links a:hover {
+  text-decoration: underline;
+}
+
+.btn-steam {
+  background: #171a21;
+  color: #fff;
+  width: 100%;
+  font-weight: bold;
+  border: none;
+  margin-top: 10px;
+}
+.btn-steam:hover {
+  background: #22252d;
+}
+.circle-icon {
+  width: 41px;
+  height: 41px;
+  background: linear-gradient(orange, rgb(255, 64, 64)); 
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropdown-toggle {
+      font-size: 24px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .dropdown-menu {  
+      display: none;
+      position: absolute;
+      top: 30px;
+      right: 0;
+      background-color: #fff;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      padding: 10px;
+      min-width: 150px;
+      z-index: 1000;
+    }
+
+    .dropdown:hover .dropdown-menu {
+      display: block;
+    }
+
+    .dropdown-menu a {
+      display: block;
+      text-decoration: none;
+      padding: 8px;
+      color: #333;
+    }
+
+    .dropdown-menu a:hover {
+      background-color: #f0f0f0;
+    }

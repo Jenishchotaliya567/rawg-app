@@ -1,0 +1,33 @@
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import './index.css';
+
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import reportWebVitals from './reportWebVitals';
+import {Home} from './components/Home';
+import Info from './components/Info';
+
+import Card from './components/Card';
+import Bigcard from './components/Bigcard';
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+    <>
+    <BrowserRouter>
+<Routes>
+  <Route path="/" element={<Home/>}>
+    <Route index element={<Card/>}/>
+    <Route path="/home" element={<Card/>}/>
+        <Route path="/bigcard" element={<Bigcard/>}/>
+    <Route path="info/:gameId" element={<Info/>}/> {/* <-- yeh line change karo */}
+  </Route>
+</Routes>
+    </BrowserRouter>
+  
+    </>
+);
+
+// If you want to start measuring performance in your app, pass a function
+// to log results (for example: reportWebVitals(console.log))
+// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
+reportWebVitals();
